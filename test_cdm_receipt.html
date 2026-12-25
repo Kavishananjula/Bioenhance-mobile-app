@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CDM Receipt Test Samples - BioEnhance</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    body {
+      background: #0f172a;
+      color: #f8fafc;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 30px 20px;
+    }
+    .header {
+      text-align: center;
+      margin-bottom: 25px;
+      max-width: 650px;
+    }
+    .badge {
+      display: inline-block;
+      background: #10B981;
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+    h1 { font-size: 24px; font-weight: 700; color: #fff; margin-bottom: 8px; }
+    p { font-size: 14px; color: #94a3b8; line-height: 1.5; }
+    .instructions {
+      background: #1e293b;
+      border: 1px solid #334155;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin-bottom: 25px;
+      max-width: 650px;
+      width: 100%;
+    }
+    .instructions h3 {
+      font-size: 15px;
+      color: #38bdf8;
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .instructions ol {
+      padding-left: 20px;
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.8;
+    }
+    .tabs {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+    .tab-btn {
+      background: #1e293b;
+      border: 1px solid #334155;
+      color: #94a3b8;
+      padding: 10px 20px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 14px;
+      transition: all 0.2s;
+    }
+    .tab-btn.active {
+      background: #2563eb;
+      color: #fff;
+      border-color: #3b82f6;
+      box-shadow: 0 4px 12px rgba(37,99,235,0.3);
+    }
+    .receipt-container {
+      background: #ffffff;
+      color: #111827;
+      border-radius: 12px;
+      box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+      padding: 24px;
+      max-width: 420px;
+      width: 100%;
+      position: relative;
+    }
+    .receipt-img-view {
+      width: 100%;
+      border-radius: 8px;
+      display: block;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    }
+    /* Thermal styling for HTML receipt */
+    .thermal-slip {
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 13px;
+      line-height: 1.4;
+      color: #111;
+      background: #fbfbfb;
+      border: 1px solid #e2e8f0;
+      padding: 20px;
+      border-radius: 6px;
+    }
+    .thermal-slip .center { text-align: center; }
+    .thermal-slip .bold { font-weight: bold; }
+    .thermal-slip .bank-title { font-size: 16px; font-weight: 900; letter-spacing: 0.5px; }
+    .thermal-slip .divider {
+      border-bottom: 1px dashed #333;
+      margin: 10px 0;
+    }
+    .thermal-slip .double-divider {
+      border-bottom: 2px dashed #000;
+      margin: 12px 0;
+    }
+    .thermal-slip .row {
+      display: flex;
+      justify-content: space-between;
+      margin: 4px 0;
+    }
+    .thermal-slip .big-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 15px;
+      font-weight: 900;
+      margin: 8px 0;
+    }
+    .actions {
+      display: flex;
+      gap: 12px;
+      margin-top: 20px;
+    }
+    .btn-action {
+      background: #334155;
+      color: #fff;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .btn-action:hover { background: #475569; }
+  </style>
+</head>
+<body>
+
+  <div class="header">
+    <div class="badge">OCR Testing Tool</div>
+    <h1>CDM Receipt Samples for Testing</h1>
+    <p>මෙම රිසිට්පත් භාවිතා කර ඔබගේ BioEnhance App එකේ ඇති CDM Slip Auto-Reader (OCR) එක පරීක්ෂා කර බලන්න.</p>
+  </div>
+
+  <div class="instructions">
+    <h3>📱 පරීක්ෂා කරන්නේ කෙසේද (How to Test):</h3>
+    <ol>
+      <li>BioEnhance App එකේ <b>Payments</b> &rarr; <b>Upload CDM Receipt</b> වෙත යන්න.</li>
+      <li><b>"Take Photo 📸"</b> ඔබා මෙම Monitor තිරයේ දිස්වන රිසිට්පතෙහි ඡායාරූපයක් (Photo එකක්) ගන්න. (නැතහොත් Save කර Gallery එකෙන් තෝරන්න).</li>
+      <li>තත්පර 1-2ක් ඇතුළත <b>Bank Name</b>, <b>Amount (රු. 36,000 / රු. 45,000)</b>, <b>Ref No</b> සහ <b>Date</b> ස්වයංක්‍රීයව Fill වේ!</li>
+    </ol>
+  </div>
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showReceipt('comb')">1. Commercial Bank (LKR 36,000)</button>
+    <button class="tab-btn" onclick="showReceipt('boc')">2. Bank of Ceylon BOC (LKR 45,000)</button>
+  </div>
+
+  <!-- Commercial Bank (Image and Thermal) -->
+  <div id="receipt-comb" class="receipt-container">
+    <img src="sample_cdm_receipt.jpg" alt="Commercial Bank CDM Receipt" class="receipt-img-view" />
+    <div style="margin-top: 15px; text-align: center; color: #64748b; font-size: 12px;">
+      Commercial Bank CDM Cash Deposit Receipt (LKR 36,000.00)
+    </div>
+  </div>
+
+  <!-- Bank of Ceylon BOC Thermal -->
+  <div id="receipt-boc" class="receipt-container" style="display:none;">
+    <div class="thermal-slip">
+      <div class="center bold bank-title">BANK OF CEYLON</div>
+      <div class="center" style="font-size:12px; margin-top:2px;">CASH RECYCLER TRANSACTION SLIP</div>
+      <div class="center" style="font-size:11px; color:#444;">BRANCH: KANDY METRO (0024)</div>
+      <div class="divider"></div>
+      <div class="row"><span>DATE/TIME:</span><span>2026-10-18 16:40:12</span></div>
+      <div class="row"><span>TERMINAL ID:</span><span>BOC-CDM-08</span></div>
+      <div class="row"><span>SLIP NO / REF:</span><span class="bold">BOC-8829415</span></div>
+      <div class="row"><span>A/C NUMBER:</span><span>*******8912</span></div>
+      <div class="row"><span>A/C NAME:</span><span>BIO ENHANCE HOLDINGS</span></div>
+      <div class="divider"></div>
+      <div class="row"><span>CURRENCY:</span><span>LKR</span></div>
+      <div class="row"><span>NOTES (5000 x 9):</span><span>45,000.00</span></div>
+      <div class="double-divider"></div>
+      <div class="big-row">
+        <span>TOTAL DEPOSITED:</span>
+        <span>LKR 45,000.00</span>
+      </div>
+      <div class="double-divider"></div>
+      <div class="row"><span>STATUS:</span><span class="bold">SUCCESSFUL</span></div>
+      <div class="row"><span>COMMISSION:</span><span>0.00</span></div>
+      <div class="row"><span>NET AMOUNT:</span><span class="bold">45,000.00</span></div>
+      <div class="divider"></div>
+      <div class="center" style="margin-top: 10px; font-size: 11px;">THANK YOU FOR BANKING WITH BOC</div>
+      <div class="center" style="font-size: 10px; color: #666; margin-top: 4px;">INQUIRIES: 1975 | www.boc.lk</div>
+      <div class="center" style="font-size: 18px; letter-spacing: 4px; margin-top: 8px;">||||||||||||||||||||||||||||||||</div>
+    </div>
+  </div>
+
+  <div class="actions">
+    <button class="btn-action" onclick="window.print()">🖨️ Print Receipt</button>
+  </div>
+
+  <script>
+    function showReceipt(type) {
+      const btns = document.querySelectorAll('.tab-btn');
+      btns.forEach(b => b.classList.remove('active'));
+      if (type === 'comb') {
+        btns[0].classList.add('active');
+        document.getElementById('receipt-comb').style.display = 'block';
+        document.getElementById('receipt-boc').style.display = 'none';
+      } else {
+        btns[1].classList.add('active');
+        document.getElementById('receipt-comb').style.display = 'none';
+        document.getElementById('receipt-boc').style.display = 'block';
+      }
+    }
+  </script>
+
+</body>
+</html>

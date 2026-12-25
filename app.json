@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "BioEnhance",
+    "slug": "bioenhance-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "icon": "./src/assets/images/logo.png",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.bioenhance.app"
+    },
+    "android": {
+      "package": "com.bioenhance.app",
+      "adaptiveIcon": {
+        "foregroundImage": "./src/assets/images/logo.png",
+        "backgroundColor": "#FFFFFF"
+      }
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow BioEnhanceApp to access your camera to scan QR codes."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow BioEnhanceApp to access your camera to capture receipt images.",
+          "photosPermission": "Allow BioEnhanceApp to access your photos to upload receipt images."
+        }
+      ],
+      "expo-status-bar",
+      "expo-sqlite",
+      "expo-sharing",
+      "expo-font",
+      "expo-asset"
+    ]
+  }
+}
